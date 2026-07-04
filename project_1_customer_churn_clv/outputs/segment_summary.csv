@@ -1,0 +1,10 @@
+value_segment,risk_bucket,customers,avg_clv,avg_churn_probability
+High,Low,10,21620.9,0.21
+High,Medium,17,22144.71,0.47
+High,High,15,22053.6,0.83
+Low,Low,22,5674.27,0.25
+Low,Medium,51,5176.08,0.52
+Low,High,49,5585.12,0.82
+Medium,Low,62,12307.92,0.23
+Medium,Medium,57,12174.47,0.52
+Medium,High,67,12270.12,0.81
